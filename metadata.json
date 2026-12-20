@@ -1,0 +1,6 @@
+{
+  "name": "Corona y Acero",
+  "description": "Juego de combate medieval multijugador 3D estilo Mount & Blade con ataque y bloqueo direccional, caballería, órdenes de escuadrón y bots IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
